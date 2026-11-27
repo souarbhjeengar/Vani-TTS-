@@ -1,0 +1,10 @@
+{
+  "name": "Vaani",
+  "description": "Offline Hindi and English text-to-speech and noise-cleared voice recognition studio with exportable Flutter Android local engine integration.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
